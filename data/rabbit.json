@@ -8,11 +8,5 @@
     "percentToQualify": 100,
     "password": "Not Copyable",
     "records": [
-        {
-            "user": "Eulers",
-            "link": "None",
-            "percent": 100,
-            "hz": 240
-        }
     ]
 }
