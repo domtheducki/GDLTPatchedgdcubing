@@ -6,7 +6,13 @@
     "verifier": "Matthew",
     "verification": "https://www.youtube.com/watch?v=u2AxUUrsku8",
     "percentToQualify": "100",
-    "password": "60 (!)",
+    "password": "75",
     "records": [
+         {
+            "user": "Euler",
+            "link": "none",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
